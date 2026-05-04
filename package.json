@@ -11,6 +11,6 @@
   "dependencies": {
     "esm": "^3.2.25",
     "lorem-ipsum": "^2.0.3",
-    "uuid": "^7.0.2"
+    "uuid": "^14.0.0"
   }
 }
